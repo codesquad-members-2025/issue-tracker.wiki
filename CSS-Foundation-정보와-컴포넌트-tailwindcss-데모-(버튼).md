@@ -1,4 +1,5 @@
 Figma 디자인 토큰(Figma Foundation)을 기반으로 생성된 CSS Foundation 정보입니다.
+tailwindcss 기반 예시입니다.
 아래 코드 / 데모 참고하세요.
 
 
